@@ -1,6 +1,3 @@
-# Hardware
-This README focuses on the hardware used and possible future add-ons/upgrades. Also includes network configuration and structure
-
 ## Computer Specs
 Orange Pi 5 with the following specs:
 - **Rockchip RK3588S:** Powerful enough for running Genshin Impact on Android, approximately equivalent to SD855. Enough for one or two heavy software or many lightweight programs
