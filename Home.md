@@ -1,4 +1,3 @@
-# pelochus-homelab Wiki
 Welcome to the Wiki. This Wiki's purpose is to have a brief explanation of the following sections:
 - General: Including hardware, OS, software and backups
 - Technical: For each technology used, mainly Ansible and Docker
