@@ -1,6 +1,3 @@
-# Operating System
-This README focuses on the OS and its configuration
-
 ## OS
 I'm using this Armbian variant:
 - **Jammy:** I prefer the Ubuntu-based variant rather than the Debian one (Bookworm)
