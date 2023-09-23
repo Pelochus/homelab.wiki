@@ -71,7 +71,7 @@ It is recommended to move the volume to an external storage if it is faster than
 
 **Uses port 25565 for Java and 19132 for Bedrock**
 
-### Port List
+## Port List
 | Software      | Port  |
 | ------------- | :---: |
 | Pi-Hole       | 88    |
@@ -86,11 +86,11 @@ It is recommended to move the volume to an external storage if it is faster than
 | MC Bedrock    | 19132 |
 | Homarr        | 7575  |
 
-### Dynamic DNS
+## Dynamic DNS
 DynDNS is used here due to obvious reasons. I'm using NoIP because ISP's router supports it, but I would prefer to use Dynu since it doesn't require an email confirmation every 30 days, but this router doesn't support it and I don't want a DUC service in my homelab installed. 
 **Note to self**: Change once I change routers, if the router supports Dynu.
 
-### Possible alternatives
+## Possible alternatives
 - **Very interesting**: KSMBD (Samba integrated into Linux 6.6) as alternative to userspace Samba
 - OMV / NextCloud as an upgraded alternative to Samba + SFTP
 - Grafana / Prometheus as alternatives to Netdata (way more configurable, less friendly and probably heavier on CPU/RAM/Disk)
