@@ -1,4 +1,4 @@
-## Computer Specs
+# Computer Specs
 Orange Pi 5 with the following specs:
 - **Rockchip RK3588S:** Powerful enough for running Genshin Impact on Android, approximately equivalent to SD855. Enough for one or two heavy software or many lightweight programs
 - **4GB RAM**
@@ -9,18 +9,18 @@ Orange Pi 5 with the following specs:
 - **WD External HDD 4TB:** Used for the whole OS and data
 - **Filesystem:** OS default, ext4
 
-## Networking
+# Networking
 Using **10.0.0.0/16** for private IP addressing because it is cleaner looking than 192.168.0.0. The net is divided this way:
 - 10.0.0.0/8 for DHCP and router
 - 10.0.1.0/8 for this server
   - TODO: Once using Docker, assign a different IP to each container in this range
 - 10.0.2.0/8 for a Raspberry Pi I have controlling my 3D printer
 
-## Future upgrades
+# Future upgrades
 - Add more disk space
 - RAID configuration (Better do on a true server, not on an Orange Pi...)
 - Change filesystem to ZFS or something more suitable for a server
 
-## TODO:
+# TODO:
 - Look up more possible ugprades, especially for Orange Pi 5
 - Make physical installation cool, with proper cable management and some decorations, like ambient lighting (remember RPi 4 cluster with liquid refrigeration on a wall?)
