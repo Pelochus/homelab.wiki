@@ -1,4 +1,0 @@
-- Hardware
-- OS
-- Software
-- Backups
