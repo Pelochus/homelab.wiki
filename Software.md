@@ -96,7 +96,7 @@ DynDNS is used here due to obvious reasons. I'm using NoIP because ISP's router 
 - Grafana / Prometheus as alternatives to Netdata (way more configurable, less friendly and probably heavier on CPU/RAM/Disk)
 - Deluge / Transmission as alternatives to qBittorrent
 
-## TODO:
+# TODO:
 - Finish this README accordingly to what software has been added
 - Use Docker containers for the following:
     - qBittorrent-nox
