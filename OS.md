@@ -1,4 +1,3 @@
-## OS
 I'm using this Armbian variant:
 - **Jammy:** I prefer the Ubuntu-based variant rather than the Debian one (Bookworm)
 - **Stable:** Better than rolling releases because I want stability for a server
@@ -6,7 +5,7 @@ I'm using this Armbian variant:
 
 The reason for using Armbian is **both lightness and support**. Ubuntu Server is perhaps too heavy for a SBC, even one this powerful
 
-## Configuration
+# Configuration
 Ordered chronologically. SSH is enabled by default on Armbian
 - Update OrangePi Firmware (optional, I believe it can only be updated through OrangePi OS)
 - Looked for useful options on armbian-config and changed them if considered useful/important
@@ -37,7 +36,7 @@ If after a reboot or changing SSH session aliases don't work, see this [guide](h
 echo "source /root/.bashrc" >> /root/.bash_profile
 ```
 
-## Maintenance
+# Maintenance
 Since any SBC is simple enough to not need any hardware maintenance (apart from replacing broken parts), I added this section here in OS, which is the only section that needs frequent maintenance. There is a specific [script](https://github.com/Pelochus/pelochus-homelab/os/os-maintenance.sh) for maintenance which does the following:
 - **Update && clean:** Runs apt looking to update software and calls apt autoclean afterwards
 - **Pi-Hole Update:** Runs pihole -up in order to update Pi-Hole adlists
@@ -47,11 +46,11 @@ Since any SBC is simple enough to not need any hardware maintenance (apart from 
 
 This maintenance script uses **apt full-upgrade** (same as apt-get dist-upgrade) instead of upgrade. See main difference [here](https://askubuntu.com/questions/194651/why-use-apt-get-upgrade-instead-of-apt-get-dist-upgrade)
 
-## Alternatives
+# Alternatives
 Here are some OS alternatives:
 - **DietPi:** Even more lightweight than Armbian, also has many utilities pre-installed for ease of setup. More generic, perhaps less focused support
 - **Ubuntu Server:** Slightly heavy, recommended if using a proper x86 server with more RAM and CPU. Has a lot support due to being one of the most used server distros
 
-## TODO:
+# TODO:
 - Change Filesystem to ZFS/BTRFS?
 - Investigate MergerFS and SnapRAID (future builds with proper server HW and storage)
