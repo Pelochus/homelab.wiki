@@ -22,7 +22,7 @@ Ordered chronologically. SSH is enabled by default on Armbian
 
 Only VPN port is open because WireGuard has a really low network overhead, so it is easier and more secure to just open the VPN port to connect to every other service (SSH, Pi-Hole, NAS...). Minecraft is an exception here, shouldn't give VPN profiles to every friend/family member that wants to connect to the server
 
-### Adding aliases to .bashrc
+## Adding aliases to .bashrc
 To add my aliases list to ```.bashrc``` just insert this command:
 ```shell
 cat aliases-list.txt >> /home/user/.bashrc
