@@ -14,7 +14,6 @@ Ordered chronologically. SSH is enabled by default on Armbian
 - Add non-root main user. Add to docker & sudoers groups
 - SWAP enabled (especifically, [ZSWAP](https://docs.armbian.com/User-Guide_Fine-Tuning/#swap-for-experts) on Armbian)
 - Configure cron, for automating backups/updates/maintenance...
-- Other basic configurations, like updates
 - Open VPN Wireguard port (51820/UDP)
 - Open Minecraft and VPN ports (25565/both & 19132/UDP)
 - Enable 3D HW acceleration (Optional, See [this](https://www.armbian.com/orangepi-5/))
@@ -48,6 +47,7 @@ This maintenance script uses **apt full-upgrade** (same as apt-get dist-upgrade)
 
 # Alternatives
 Here are some OS alternatives:
+- **CasaOS:** New contender, quite interesting, even has an "appstore" for typical Docker containers in homelabs
 - **DietPi:** Even more lightweight than Armbian, also has many utilities pre-installed for ease of setup. More generic, perhaps less focused support
 - **Ubuntu Server:** Slightly heavy, recommended if using a proper x86 server with more RAM and CPU. Has a lot support due to being one of the most used server distros
 
