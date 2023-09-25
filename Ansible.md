@@ -1,3 +1,12 @@
+# Initial configuration
+Check each role ```defaults``` variables and ```group_vars```, may need some minor modifications before first run. For example:
+```yaml
+# Inside roles/config/default
+maintenance_path: /root/ansible/os-maintenance.yml
+# Change to, for example
+maintenance_path: /home/{{ user }}/ansible/os-maintenance.yml 
+```
+
 # Running
 Right now, no previous Ansible configuration is needed if running as root
 
