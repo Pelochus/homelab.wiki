@@ -7,6 +7,8 @@ Assuming you already have your OS **(only Debian/Ubuntu based right now!)** inst
   - TODO: Add from all default variables in Ansible roles, compose files and aliases-list
 - If using a cluster setup, change inventories and playbooks accordingly
 
+Finally, install PiHole and PiVPN the normal way, since they are not recommended to be installed via Docker. **Change PiHole port to 88**
+
 # Setup
 Run in this order:
 
