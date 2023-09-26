@@ -15,7 +15,8 @@ ansible-playbook os-config.yml
 ansible-playbook software-deploy.yml
 ```
 
-It is recommended to run each one separately, just in case there is a need for solving some problems before going into the next stage
+It is recommended to run each one separately, just in case there is a need for solving some problems before going into the next stage.
+Alternatively, you can use ```setup.sh```interactive script for doing the same. It also checks for the installation of Ansible.
 
 Additionally, for manual backups and/or maintenance, run:
 
