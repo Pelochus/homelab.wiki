@@ -24,7 +24,7 @@ Only VPN port is open because WireGuard has a really low network overhead, so it
 ## Adding aliases to .bashrc
 To add my aliases list to ```.bashrc``` just insert this command:
 ```shell
-cat aliases-list.txt >> /home/user/.bashrc
+cat aliases-list.txt >> /home/$USER/.bashrc
 cat aliases-list.txt >> /root/.bashrc
 ```
 This assumes ```aliases-list.txt``` is in the root of the current path. Substitute ```user``` with the corresponding username used. It is a personal list, so it may be useless for anyone else
