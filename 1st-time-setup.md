@@ -10,7 +10,7 @@ Assuming you already have your OS **(only Debian/Ubuntu based right now!)** inst
 Finally, install PiHole and PiVPN the normal way, since they are not recommended to be installed via Docker. **Change PiHole port to 88**
 
 # Setup
-Run in this order:
+Clone this repo, ideally with SSH. Then go to the ```ansible``` folder and run in this order:
 
 ```bash
 ansible-playbook os-config.yml
