@@ -17,7 +17,7 @@ ansible-playbook os-config.yml
 ansible-playbook software-deploy.yml
 ```
 
-Remember to add ```-K``` if not running as root
+**Remember to add ```-K``` if not running as root**
 
 It is recommended to run each one separately, just in case there is a need for solving some problems before going into the next stage.
 Alternatively, you can use ```setup.sh``` interactive script for doing the same. It also checks for the installation of Ansible.
