@@ -17,6 +17,8 @@ ansible-playbook os-config.yml
 ansible-playbook software-deploy.yml
 ```
 
+**Remember to add ```-K``` if not running as root**
+
 It is better to run independently just in case anything fails. Once both playbooks finished succesfully, the other two playbooks should run automatically once a week
 
 # Playbooks
