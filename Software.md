@@ -75,6 +75,7 @@ It is recommended to move the volume to an external storage if it is faster than
 | Software      | Port  |
 | ------------- | :---: |
 | Pi-Hole       | 88    |
+| NGINX         | 81    |
 | PiVPN         | 51820 |
 | Netdata       | 19999 |
 | qBittorrent   | 8080  |
@@ -85,10 +86,10 @@ It is recommended to move the volume to an external storage if it is faster than
 | MC Java       | 25565 |
 | MC Bedrock    | 19132 |
 | Homarr        | 7575  |
+| VSCode        | 8443  |
 
 ## Dynamic DNS
-DynDNS is used here due to obvious reasons. I'm using NoIP because ISP's router supports it, but I would prefer to use Dynu since it doesn't require an email confirmation every 30 days, but this router doesn't support it and I don't want a DUC service in my homelab installed. 
-**Note to self**: Change once I change routers, if the router supports Dynu.
+DynDNS is used here due to obvious reasons. I'm using NoIP because ISP's router supports it, but I'm also using DuckDNS as it works better with NGINX
 
 ## Possible alternatives
 - **Very interesting**: KSMBD (Samba integrated into Linux 6.6) as alternative to userspace Samba
@@ -98,10 +99,4 @@ DynDNS is used here due to obvious reasons. I'm using NoIP because ISP's router 
 
 # TODO:
 - Finish this README accordingly to what software has been added
-- Use Docker containers for the following:
-    - qBittorrent-nox
-    - Jelly*
-    - *Arr
-    - Homarr
-    - MC
 - Not using Docker for PiHole/PiVPN and Monitoring Software because Docker is not the preferred installation method or it does not make sense (VPN behind a container is unnecessary, WireGuard is very stable, adding containers is just adding overhead and IP problems)
