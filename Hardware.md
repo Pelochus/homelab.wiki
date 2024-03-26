@@ -1,9 +1,8 @@
 # Computer Specs
-Orange Pi 5 with the following specs:
-- **Rockchip RK3588S:** Powerful enough for running Genshin Impact on Android, approximately equivalent to SD855. Enough for one or two heavy software or many lightweight programs
-- **4GB RAM**
-- **Added heatsinks and fan**
-- **M.2 NVMe expansion possibility:** Uses PCIe 2.0x1, up to 500 MB/s. Compatible with 2242 and 2230 SSDs. Also compatible with eMMC and SATA SSDs (this one needs extra configuration)
+Intel MINI PC (no brand) with the following specs:
+- **Intel N100 (Alder Lake):** Better than the Rockchip in an Orange Pi 5. Good codecs support (even AV1!)
+- **16GB RAM**
+- **512 GB SSD**, is a SATA one (around 500MB/s R/W) but is more than enough
 
 ## Storage
 - **WD External HDD 4TB:** Used for the whole OS and data
@@ -18,7 +17,7 @@ Using **10.0.0.0/16** for private IP addressing because it is cleaner looking th
 
 # Future upgrades
 - Add more disk space
-- RAID configuration (Better do on a true server, not on an Orange Pi...)
+- RAID configuration (Better do on a true server, not on a Mini PC...)
 - Change filesystem to ZFS or something more suitable for a server
 
 # TODO:
