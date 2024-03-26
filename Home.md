@@ -53,4 +53,6 @@ Guides I used for building this server:
 
 [Minecraft Server in Docker with Bedrock support](https://jamesachambers.com/minecraft-java-bedrock-server-together-geyser-floodgate/)
 
+[Use SSL in Local Network](https://www.youtube.com/watch?v=qlcVx-k-02E)
+
 [DuckDNS Configuration](https://www.duckdns.org/install.jsp?tab=linux-cron)
