@@ -35,5 +35,5 @@ ansible-playbook backup.yml
 # After first setup
 - Restore services backups like Pi-Hole, PiVPN, *Arr...
 - Don't forget to check settings of each one individually. Not all configurations are saved or properly restored.
-- Finish Samba setup with ```smbpasswd -a user``` (I have not found an automatic way, probably best leaving it this way)
+- Finish Samba setup with ```ksmbd.adduser``` or ```smbpasswd -a user``` (I have not found an automatic way, probably best leaving it this way)
 - Configure new services or services which do not have a backup (qBittorrent, Netdata/Grafana...)
