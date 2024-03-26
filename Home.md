@@ -15,20 +15,20 @@ Welcome to the Wiki. This Wiki's purpose is to have a brief explanation of the f
 # General Info
 ## Hardware
 This is the hardware used:
-- Orange Pi 5 4GB
-- Heatsinks + Fan + Case
-- 5V4A USB-C PSU
+- Intel Mini PC (N100 Alder Lake, 16 GB RAM, 512 GB SATA SSD)
 - WD external HDD 4TB
 - Gigabit Ethernet
 
 ## OS
-I am using Armbian as the main OS. It is lighter than the official Orange Pi OS, has more support and probably will be updated way more and longer in time. There are more details in this wiki, about configuration, maintenance, automation...
+I am using Ubuntu Server 24.04 LTS as the main OS. Plain and simple, long support. In the future, I may migrate to Debian, but currently Debian 12 does not have the kernel version I want.
 
 ## Software
 Here's a list of the main services/programs used. It is **approximately ordered by importance / ease of installation and, due to ease of installation, preferred order of installation**:
 - Pi-Hole
 - PiVPN with Wireguard
 - Netdata
+- NGINX Proxy Manager
+- VSCode Server
 - qBittorrent with webUI enabled
 - Samba + SFTP (Simple NAS setup)
 - Jellyfin + *Arr Software + Jellyseer
@@ -52,3 +52,5 @@ Guides I used for building this server:
 [WikiArr for *Arr Installations](https://wiki.servarr.com/)
 
 [Minecraft Server in Docker with Bedrock support](https://jamesachambers.com/minecraft-java-bedrock-server-together-geyser-floodgate/)
+
+[DuckDNS Configuration](https://www.duckdns.org/install.jsp?tab=linux-cron)
