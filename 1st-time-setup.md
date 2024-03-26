@@ -1,4 +1,7 @@
 # Before first setup
+First of all, configure DDNS or buy a domain name. I currently use DuckDNS + No IP (as backup).
+Follow this guide for installing DuckDNS https://www.duckdns.org/install.jsp?tab=linux-cron
+
 Assuming you already have your OS **(only Debian/Ubuntu based right now!)** installed and have SSH access, you should:
 - Optionally configure SSH keys
 - Optionally configure Git through SSH
