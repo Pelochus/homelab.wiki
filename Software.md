@@ -33,6 +33,7 @@ Has clients in these [platforms](https://jellyfin.org/downloads/clients/). **Use
 - 8920/tcp is used by default for HTTPS traffic
 
 ## ArrInstall: Install Radarr, Sonarr and other *Arr programs
+Note: Right now I'm using Docker, which is probably wait better for these
 This script install easily *Arr programs. **IMPORTANT It is updated manually, so everytime running it, you should be checking if there's a newer version**. See the official link in [WikiArr](https://wiki.servarr.com/install-script)
 
 - Radarr **uses port 7878** for webUI
@@ -40,6 +41,9 @@ This script install easily *Arr programs. **IMPORTANT It is updated manually, so
 
 ## Jellyseerr
 Overseer fork for Jellyfin. Allows easy request of movies and shows through a cleaner, simpler web interface than Radarr / Sonarr or plain qBittorrent. Also useful because it combines both Radarr and Sonarr into one webUI. Install after Jellyfin and Arr software. **Uses port 5055**
+
+## PyLoad
+For downloading stuff from the web. Like JDownloader, but for a server. Simpler, works better and off-loads computers from staying awake for only downloading. **Uses port 8000**
 
 # Others
 ## Minecraft
@@ -82,7 +86,9 @@ It is recommended to move the volume to an external storage if it is faster than
 | Jellyfin      | 8096  |
 | Jellyseerr    | 5055  |
 | Radarr        | 7878  |
+| Sonarr        | 8989  |
 | Prowlarr      | 9696  |
+| PyLoad        | 8000  |
 | MC Java       | 25565 |
 | MC Bedrock    | 19132 |
 | Homarr        | 7575  |
