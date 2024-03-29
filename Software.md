@@ -6,8 +6,8 @@ Installs Pi-Hole the official way with user interaction required. Needs full con
 ## PiVPN
 Exactly the same as Pi-Hole, very similar installation and way of backing up/restoring backups. Uses either OpenVPN or Wireguard port, depending on what user selected as VPN protocol **(1194/UDP 443/TCP for OpenVPN, 51820 for WireGuard)**
 
-## Samba + SFTP
-Very simple NAS-like setup. SFTP is automatically working since using OpenSSH (**uses SSH port, 22**). Samba is completely installed and configured in script, but needs minimal user interaction (folder name, username and password)
+## Samba (ksmbd) + SFTP
+Very simple NAS-like setup. SFTP is automatically working since using OpenSSH (**uses SSH port, 22**). Samba is completely installed and configured in script, but needs minimal user interaction (folder name, username and password). Currently using the Linux kernel implementation which is around 10-25% faster.
 
 ## Netdata
 Very lightweight way of monitoring the server, has connection to cloud for easily and securely connecting remotely to Netdata. May need compiling depending on architecture used. **Uses port 19999**
