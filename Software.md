@@ -33,10 +33,11 @@ Has clients in these [platforms](https://jellyfin.org/downloads/clients/). **Use
 - 8920/tcp is used by default for HTTPS traffic
 
 ## ArrInstall: Install Radarr, Sonarr and other *Arr programs
-Note: Right now I'm using Docker, which is probably wait better for these
+### Note: Right now I'm using Docker, which is probably wait better for these
 This script install easily *Arr programs. **IMPORTANT It is updated manually, so everytime running it, you should be checking if there's a newer version**. See the official link in [WikiArr](https://wiki.servarr.com/install-script)
 
 - Radarr **uses port 7878** for webUI
+- Sonarr **uses port 8989** for webUI
 - Prowlarr **uses port 9696** for webUI
 
 ## Jellyseerr
