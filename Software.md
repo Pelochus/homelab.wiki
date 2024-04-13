@@ -3,8 +3,8 @@
 Installs Pi-Hole the official way with user interaction required. Needs full configuration or restoring a backup after installation.
 **Uses port 80 for webUI and administration but change it to port 88 if it conflicts**
 
-## PiVPN
-Exactly the same as Pi-Hole, very similar installation and way of backing up/restoring backups. Uses either OpenVPN or Wireguard port, depending on what user selected as VPN protocol **(1194/UDP 443/TCP for OpenVPN, 51820 for WireGuard)**
+## Wireguard Easy
+Easily install Wireguard in Docker. Substitutes older PiVPN **(51820 for WireGuard, 51821 for WebUI)**
 
 ## Samba (ksmbd) + SFTP
 Very simple NAS-like setup. SFTP is automatically working since using OpenSSH (**uses SSH port, 22**). Samba is completely installed and configured in script, but needs minimal user interaction (folder name, username and password). Currently using the Linux kernel implementation which is around 10-25% faster.
@@ -81,7 +81,7 @@ It is recommended to move the volume to an external storage if it is faster than
 | ------------- | :---: |
 | Pi-Hole       | 88    |
 | NGINX         | 81    |
-| PiVPN         | 51820 |
+| WG Easy       | 51820 |
 | Netdata       | 19999 |
 | qBittorrent   | 8080  |
 | Jellyfin      | 8096  |
@@ -106,4 +106,3 @@ DynDNS is used here due to obvious reasons. I'm using NoIP because ISP's router 
 
 # TODO:
 - Finish this README accordingly to what software has been added
-- Not using Docker for PiHole/PiVPN and Monitoring Software because Docker is not the preferred installation method or it does not make sense (VPN behind a container is unnecessary, WireGuard is very stable, adding containers is just adding overhead and IP problems)
