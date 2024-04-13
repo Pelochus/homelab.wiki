@@ -4,13 +4,13 @@ Welcome to the Wiki. This Wiki's purpose is to have a brief explanation of the f
 
 # Index
 - General:
-  - [Hardware]()
-  - [OS]()
-  - [Software]()
-  - [Backups]()
+  - [Hardware](https://github.com/Pelochus/pelochus-homelab/wiki/Hardware)
+  - [OS](https://github.com/Pelochus/pelochus-homelab/wiki/OS)
+  - [Software](https://github.com/Pelochus/pelochus-homelab/wiki/Software)
+  - [Backups](https://github.com/Pelochus/pelochus-homelab/wiki/Backups)
 - Technical:
-  - [Ansible]()
-  - [Docker]()
+  - [Ansible](https://github.com/Pelochus/pelochus-homelab/wiki/Ansible)
+  - [Docker](https://github.com/Pelochus/pelochus-homelab/wiki/Docker)
 
 # General Info
 ## Hardware
