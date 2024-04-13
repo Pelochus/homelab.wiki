@@ -25,12 +25,12 @@ I am using Ubuntu Server 24.04 LTS as the main OS. Plain and simple, long suppor
 ## Software
 Here's a list of the main services/programs used. It is **approximately ordered by importance / ease of installation and, due to ease of installation, preferred order of installation**:
 - Pi-Hole
-- PiVPN with Wireguard
+- Wireguard Easy
 - Netdata
 - NGINX Proxy Manager
 - VSCode Server
 - qBittorrent with webUI enabled
-- Samba + SFTP (Simple NAS setup)
+- Kernel Samba + SFTP (Simple NAS setup)
 - Jellyfin + *Arr Software + Jellyseer
 - Minecraft Server with Geyser
 - Homarr
