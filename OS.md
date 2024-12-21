@@ -15,7 +15,9 @@ Only VPN port is open because WireGuard has a really low network overhead, so it
 
 ## Adding aliases to .bashrc
 To add my aliases list to ```.bashrc``` just insert this command:
+
 ```shell
+# NOTE: I have an Ansible playbook that should do this automatically
 cat aliases-list.txt >> /home/$USER/.bashrc
 cat aliases-list.txt >> /root/.bashrc
 ```
