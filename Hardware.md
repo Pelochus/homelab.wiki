@@ -12,7 +12,7 @@ Intel MINI PC (no brand) with the following specs:
 Using **10.0.0.0/16** for private IP addressing because it is cleaner looking than 192.168.0.0. The net is divided this way:
 - 10.0.0.0/24 for DHCP and router
 - 10.0.1.0/24 for this server
-  - TODO: Once using Docker, assign a different IP to each container in this range
+  - Each container is inside a Docker network, starting from 10.0.1.10
 - 10.0.2.0/24 for a Raspberry Pi I have controlling my 3D printer
 
 # Future upgrades
