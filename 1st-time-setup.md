@@ -13,6 +13,15 @@ Assuming you already have your OS **(only Debian/Ubuntu based right now!)** inst
 Finally, install PiHole then you can continue with the 1st time setup. **Change PiHole port to 88**
 
 # Setup
+
+## Quick Setup
+Clone this repo and run:
+
+```bash
+cd pelochus-homelab && bash setup.sh
+```
+
+## Semi-manual setup
 Clone this repo, ideally with SSH to your ```home``` folder. Then go to the ```ansible``` folder and run in this order:
 
 ```bash
