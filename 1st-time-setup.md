@@ -14,15 +14,21 @@ Finally, install PiHole then you can continue with the 1st time setup. **Change 
 
 # Setup
 
+First of all, clone this repo (ideally `/home/pelochus`) and pull submodules:
+
+```bash
+git clone --recurse-submodules git@github.com:Pelochus/pelochus-homelab.git
+```
+
 ## Quick Setup
-Clone this repo and run:
+Run:
 
 ```bash
 cd pelochus-homelab && bash setup.sh
 ```
 
 ## Semi-manual setup
-Clone this repo, ideally with SSH to your ```home``` folder. Then go to the ```ansible``` folder and run in this order:
+Go to the ```ansible``` folder and run in this order:
 
 ```bash
 ansible-playbook os-config.yml
