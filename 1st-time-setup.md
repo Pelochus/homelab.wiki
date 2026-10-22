@@ -1,11 +1,13 @@
 # Before first setup
 First of all, configure DDNS or buy a domain name. I currently use DuckDNS + No IP (as backup).
+TODO: Remove NoIP and just used DuckDNS
 Follow this guide for installing DuckDNS https://www.duckdns.org/install.jsp?tab=linux-cron
 
 Assuming you already have your OS **(only Debian/Ubuntu based right now!)** installed and have SSH access, you should:
 - Optionally configure SSH keys
 - Optionally configure Git through SSH
 - If applicable, configure ```/etc/fstab``` for automounting external storage
+  - It may be useful to add the following to external disks: `defaults,nofail,x-systemd.device-timeout=10s`. This allows for faster boot and not booting into maintenance mode if external HDD is disconnected
 - **Change/review default variables in the following folders:**
   - TODO: Add from all default variables in Ansible roles, compose files and aliases-list
 - If using a cluster setup, change inventories and playbooks accordingly
