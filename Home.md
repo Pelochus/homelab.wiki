@@ -20,11 +20,11 @@ This is the hardware used:
 - Gigabit Ethernet
 
 ## OS
-I am using Ubuntu Server 24.04 LTS as the main OS. Plain and simple, long support. In the future, I may migrate to Debian, but currently Debian 12 does not have the kernel version I want.
+I am using Ubuntu Server 26.04 LTS as the main OS. Plain and simple, long support.
 
 ## Software
 Here's a list of the main services/programs used. It is **approximately ordered by importance / ease of installation and, due to ease of installation, preferred order of installation**:
-- Pi-Hole
+- AdGuard Home
 - Wireguard Easy
 - Netdata
 - NGINX Proxy Manager
@@ -36,7 +36,7 @@ Here's a list of the main services/programs used. It is **approximately ordered 
 - Homarr
 
 ## Backups
-Right now, the backup strategy is only limited to software config files. For example, adlists and configuration of Pi-Hole or PiVPN profiles.
+Right now, the backup strategy is only limited to software config files. For example, adlists and configuration of DNS server, router...
 
 ## Guides
 Guides I used for building this server:
