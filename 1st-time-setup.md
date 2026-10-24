@@ -17,14 +17,14 @@ Finally, install AdGuard Home or PiHole then you can continue with the 1st time 
 First of all, clone this repo under `/home/pelochus` and pull submodules:
 
 ```bash
-git clone --recurse-submodules git@github.com:Pelochus/pelochus-homelab.git
+git clone --recurse-submodules git@github.com:Pelochus/homelab.git
 ```
 
 ## Quick Setup
 Run:
 
 ```bash
-cd pelochus-homelab && bash setup.sh
+cd homelab && bash setup.sh
 ```
 
 ## Semi-manual setup
