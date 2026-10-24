@@ -6,8 +6,8 @@ See https://github.com/Pelochus/web for more information on my webpage
 **Note to self:** Remember to install DuckDNS on the server! This is not done automatically
 
 # Networking and Monitoring 
-## Pi-Hole
-Installs Pi-Hole the official way with user interaction required. Needs full configuration or restoring a backup after installation.
+## AdGuard Home
+Installs via Docker. Needs full configuration or restoring a backup after installation.
 **Uses port 80 for webUI and administration but change it to port 88 if it conflicts**
 
 ## Wireguard Easy
@@ -45,7 +45,6 @@ This script install easily *Arr programs. **IMPORTANT It is updated manually, so
 
 - Radarr **uses port 7878** for webUI
 - Sonarr **uses port 8989** for webUI
-- Readarr **uses port 8787** for webUI
 - Prowlarr **uses port 9696** for webUI
 
 ## Jellyseerr
@@ -96,7 +95,6 @@ It is recommended to move the volume to an external storage if it is faster than
 | Jellyseerr    | 5055  |
 | Radarr        | 7878  |
 | Sonarr        | 8989  |
-| Readarr       | 8787  |
 | Prowlarr      | 9696  |
 | PyLoad        | 8000  |
 | MC Java       | 25565 |
